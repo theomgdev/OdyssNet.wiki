@@ -1,10 +1,10 @@
-[Home](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[Türkçe](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/)
+[Home](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[Türkçe](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/)
 
 # OdyssNet
 
 What can a neural network learn if you give it more time while keeping its weights fixed in size? OdyssNet explores this question with a recurrent PyTorch core. This guide follows **4.5.1**.
 
-[**Draw a digit in your browser →**](https://theomgdev.github.io/OdyssNet/#playground) · [Source](https://github.com/theomgdev/OdyssNet) · [API reference](https://github.com/theomgdev/OdyssNet/blob/main/docs/LIBRARY.md) · [Research notes](https://github.com/theomgdev/OdyssNet/blob/main/research/README.md)
+[**Draw a digit in your browser →**](https://odyssnet.cahitkarahan.com/#playground) · [Source](https://github.com/theomgdev/OdyssNet) · [API reference](https://github.com/theomgdev/OdyssNet/blob/main/docs/LIBRARY.md) · [Research notes](https://github.com/theomgdev/OdyssNet/blob/main/research/README.md)
 
 ## Choose a path
 

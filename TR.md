@@ -1,10 +1,10 @@
-[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/?lang=tr)
+[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/?lang=tr)
 
 # OdyssNet
 
 Ağırlık sayısını sabit tutup bir sinir ağına daha fazla zaman verirsek neler öğrenebilir? OdyssNet bu soruyu PyTorch üzerinde tekrarlayan bir çekirdekle araştırıyor. Bu rehber **4.5.1** sürümünü temel alıyor.
 
-[**Tarayıcıda bir rakam çiz →**](https://theomgdev.github.io/OdyssNet/?lang=tr#playground) · [Kaynak kod](https://github.com/theomgdev/OdyssNet) · [API başvurusu](https://github.com/theomgdev/OdyssNet/blob/main/docs/LIBRARY.md) · [Araştırma notları](https://github.com/theomgdev/OdyssNet/blob/main/research/README_TR.md)
+[**Tarayıcıda bir rakam çiz →**](https://odyssnet.cahitkarahan.com/?lang=tr#playground) · [Kaynak kod](https://github.com/theomgdev/OdyssNet) · [API başvurusu](https://github.com/theomgdev/OdyssNet/blob/main/docs/LIBRARY.md) · [Araştırma notları](https://github.com/theomgdev/OdyssNet/blob/main/research/README_TR.md)
 
 ## Nereden başlamalı?
 

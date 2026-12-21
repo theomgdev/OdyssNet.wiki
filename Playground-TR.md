@@ -1,8 +1,8 @@
-[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Playground)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/?lang=tr)
+[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Playground)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/?lang=tr)
 
 # Rakam deneyinin içi
 
-[Deney alanını aç](https://theomgdev.github.io/OdyssNet/?lang=tr#playground). Kutuya tek rakam çiz. İlk çizgi örneğin yerini alır. Parmağını veya fareyi kaldırdığında model çalışır. Çizgiler ekleyebilir, ardından sürgüyü 1’den 10’a taşıyabilirsin. **Örnek yükle** ile çizim yapmadan farklı şekilleri gezebilirsin.
+[Deney alanını aç](https://odyssnet.cahitkarahan.com/?lang=tr#playground). Kutuya tek rakam çiz. İlk çizgi örneğin yerini alır. Parmağını veya fareyi kaldırdığında model çalışır. Çizgiler ekleyebilir, ardından sürgüyü 1’den 10’a taşıyabilirsin. **Örnek yükle** ile çizim yapmadan farklı şekilleri gezebilirsin.
 
 ## Ekranda ne görüyorum?
 

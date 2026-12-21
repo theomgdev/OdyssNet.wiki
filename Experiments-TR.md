@@ -1,4 +1,4 @@
-[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Experiments)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/?lang=tr)
+[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Experiments)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/?lang=tr)
 
 # Görüntü ve deney rehberi
 

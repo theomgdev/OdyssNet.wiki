@@ -1,4 +1,4 @@
-**[OdyssNet](https://theomgdev.github.io/OdyssNet/) · 4.5.1**
+**[OdyssNet](https://odyssnet.cahitkarahan.com/) · 4.5.1**
 
 * [OdyssNet](https://github.com/theomgdev/OdyssNet/wiki/Home) · [TR](https://github.com/theomgdev/OdyssNet/wiki/TR)
 * [Install and solve XOR](https://github.com/theomgdev/OdyssNet/wiki/Start) · [TR](https://github.com/theomgdev/OdyssNet/wiki/Start-TR)

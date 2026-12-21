@@ -1,4 +1,4 @@
-[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Hive)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/?lang=tr)
+[Ana sayfa](https://github.com/theomgdev/OdyssNet/wiki/TR)　/　[English](https://github.com/theomgdev/OdyssNet/wiki/Hive)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/?lang=tr)
 
 # Tek hafıza, sekiz beden
 

@@ -1,8 +1,8 @@
-[Home](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[Türkçe](https://github.com/theomgdev/OdyssNet/wiki/Playground-TR)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/)
+[Home](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[Türkçe](https://github.com/theomgdev/OdyssNet/wiki/Playground-TR)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/)
 
 # Inside the digit demo
 
-[Open the playground](https://theomgdev.github.io/OdyssNet/#playground). Draw one digit in a single box. The first stroke replaces the sample. Lift the pointer to run the model, add more strokes if needed, then move the slider from 1 to 10. **Load sample** cycles through sketches without requiring a pointer.
+[Open the playground](https://odyssnet.cahitkarahan.com/#playground). Draw one digit in a single box. The first stroke replaces the sample. Lift the pointer to run the model, add more strokes if needed, then move the slider from 1 to 10. **Load sample** cycles through sketches without requiring a pointer.
 
 ## What am I seeing?
 

@@ -1,4 +1,4 @@
-[Home](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[Türkçe](https://github.com/theomgdev/OdyssNet/wiki/Hive-TR)　/　[OdyssNet ↗](https://theomgdev.github.io/OdyssNet/)
+[Home](https://github.com/theomgdev/OdyssNet/wiki/Home)　/　[Türkçe](https://github.com/theomgdev/OdyssNet/wiki/Hive-TR)　/　[OdyssNet ↗](https://odyssnet.cahitkarahan.com/)
 
 # One memory, eight bodies
 
